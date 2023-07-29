@@ -1,29 +1,21 @@
-# README #
+# Tesser_menu
 
-This README would normally document whatever steps are necessary to get your application up and running.
+The idea is that this device reads from an online spreadsheet (using the already existing abstraction).
 
-### What is this repository for? ###
+The spreadsheet contains:
 
-* Quick summary
-* Version
-* [Learn Markdown](https://bitbucket.org/tutorials/markdowndemo)
+- specific input for specific menu options
 
-### How do I get set up? ###
+- menu options themselves
 
-* Summary of set up
-* Configuration
-* Dependencies
-* Database configuration
-* How to run tests
-* Deployment instructions
+- the CC strings associated with those menu options
 
-### Contribution guidelines ###
+---
 
-* Writing tests
-* Code review
-* Other guidelines
+One usage example would be to choose a random option from those there...
 
-### Who do I talk to? ###
 
-* Repo owner or admin
-* Other community or team contact
+
+Another usage:
+
+have a CC control the prefrred option, and a different CC control when to trigger it... thsi way different devices can determine the overall behaviour...
